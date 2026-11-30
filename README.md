@@ -1,13 +1,13 @@
 # velocidad_sprint
 # **Analizador de Velocidad de Sprint (Métricas SCRUM)**
 
-##**OBJETIVO DE NEGOCIO**
+## **OBJETIVO DE NEGOCIO**
 
 Evaluar el progreso real de un equipo de desarrollo al cierre de un sprint y detectar desequilibrios en la
 carga de trabajo.
 
 
-##**QUÉ DEBE HACER TU CÓDIGO (GUÍA DE TRABAJO)**
+## **QUÉ DEBE HACER TU CÓDIGO (GUÍA DE TRABAJO)**
 
   - Limpiar estados y asignaciones: Unificar el texto de los estados (ej. "done" y "Done") y detectar si existen
   tareas huérfanas sin responsable asignado (None).
@@ -16,7 +16,7 @@ carga de trabajo.
   - Auditar carga por persona: Calcular cuántos puntos tiene asignados cada integrante del equipo y emitir una
   alerta si alguien concentra más del 40 % del trabajo total.
 
-##**DATASET SIMULADO (PYTHON PURO)**
+## **DATASET SIMULADO (PYTHON PURO)**
         
         tareas_sprint = [
         {"id": "T-01", "historia": "Login de usuarios", "puntos": 5, "estado": "Done",
